@@ -1,0 +1,143 @@
+# ==========================================
+# Python Exclusions
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Database Exclusions
+# ==========================================
+# SQLite DB files generated during runtime
+*.db
+*.sqlite3
+*.sqlite3-journal
+
+# ==========================================
+# Streamlit & Credentials
+# ==========================================
+# Local environment variables
+.env
+
+# Streamlit private secrets (contains API keys)
+.streamlit/secrets.toml
+
+# ==========================================
+# IDE / Editor Settings
+# ==========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm / WebStorm / IDEA)
+.idea/
+
+# OS-specific temporary files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Testing & Documentation
+# ==========================================
+.ipynb_checkpoints
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+*.cover
+
+# ==========================================
+# Docker
+# ==========================================
+docker-compose.override.yml
+
+# ==========================================
+# Terraform
+# ==========================================
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# ==========================================
+# Kubernetes
+# ==========================================
+kubeconfig.yaml
+
+# ==========================================
+# Jenkins
+# ==========================================
+jenkins_home/
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+kubernetes/secret.yaml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Sensitive files
+*.pem
+.env
+terraform.tfvars
+
+# Python
+.venv/
+__pycache__/
+
+# VS Code
+.vscode/
